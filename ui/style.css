@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background:#f4f6f8; }
+.card { width: 720px; margin: 60px auto; background: #fff; padding: 24px; border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+input { width: calc(100% - 12px); padding: 8px; margin:6px 0; }
+button { padding: 8px 16px; cursor:pointer; }
+.result { background:#f9fafb; padding:12px; border-radius:6px; max-height:400px; overflow:auto; }
+.warnings { color:#b85a00; margin:8px 0; }

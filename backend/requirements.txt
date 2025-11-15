@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic
+python-dotenv
+openai
+numpy
+prometheus-fastapi-instrumentator
+prometheus-client
+pytest

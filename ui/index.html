@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>TOTEM Context Engine - Demo UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Context Engine — Demo</h1>
+    <input id="query" placeholder="Enter query (e.g., risk, shipment, outage)" />
+    <input id="user_id" placeholder="user_id (optional)" />
+    <button id="btn" onclick="run()">Get Context</button>
+    <div id="warnings" class="warnings"></div>
+    <pre id="result" class="result">Results will appear here</pre>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
